@@ -1,0 +1,56 @@
+body{
+  color: white;
+  background-color: black;
+font-family: Arial, Helvetica, sans-serif
+}
+ul{
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  align-items: center;
+  padding: 16px;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid green ;
+}
+.centere {
+text-align: center;
+}
+.centro{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  height: 10vh;
+  
+  
+}
+button{
+  padding: 17px 40px;
+  border-radius: 50px;
+}
+.img {
+    max-width: 100%;
+    height: auto;
+}
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+    .container {
+        width: 100%;
+        padding: 10px;
+    }
+}
+/* No CSS */
+.img-responsiva {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Opcional: ajuda a evitar espaços extras */
+}
